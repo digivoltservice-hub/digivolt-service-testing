@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digivolt | The Best Digital Services</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Digivolt is a luxury digital marketing agency delivering enterprise-grade digital solutions.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#131826;color:#fff;scroll-behavior:smooth}
+a{text-decoration:none;color:inherit}
+
+/* HEADER */
+header{
+background:#0c1223;
+padding:16px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+.logo img{height:42px}
+nav a{margin-left:25px;font-size:15px}
+nav a:hover{color:#00e0ff}
+
+/* SECTIONS */
+section{padding:120px 70px}
+.title{text-align:center;font-size:38px;color:#00e0ff;margin-bottom:40px}
+
+/* HERO */
+#home{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(120deg,#0c1b33,#131826,#0c1b33);
+}
+.hero-text h1{
+font-size:54px;
+background:linear-gradient(90deg,#00e0ff,#ffcc70,#fff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:20px;
+}
+.hero-text p{max-width:760px;margin:auto;font-size:20px;opacity:0.9}
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 40px;
+border-radius:40px;
+background:#00e0ff;
+color:#000;
+font-weight:700;
+transition:0.4s;
+}
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 15px 30px rgba(0,224,255,0.4);
+}
+
+/* ABOUT */
+.about-wrap{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+.about-logo img{width:140px;margin-bottom:20px}
+.about-wrap img{width:100%;border-radius:20px}
+#about p{font-size:18px;line-height:1.8;opacity:0.9}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+.card{
+background:#1a2035;
+padding:35px;
+border-radius:18px;
+text-align:center;
+transition:0.4s;
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 30px 70px rgba(0,0,0,0.2);
+}
+.card img.icon{
+width:70px;
+margin-bottom:20px;
+}
+.card h3{color:#00e0ff;margin-bottom:10px}
+.card p{opacity:0.85}
+.card img.preview{
+width:100%;
+border-radius:12px;
+margin-top:15px;
+}
+
+/* CONTACT */
+form{
+max-width:600px;
+margin:auto;
+background:#1a2035;
+padding:40px;
+border-radius:18px;
+}
+input,textarea{
+width:100%;
+padding:14px;
+margin:12px 0;
+border-radius:8px;
+border:none;
+}
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:40px;
+background:#00e0ff;
+font-weight:700;
+cursor:pointer;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:14px 22px;
+border-radius:50px;
+font-weight:700;
+color:#000;
+}
+
+/* FOOTER */
+footer{
+background:#0c1223;
+text-align:center;
+padding:20px;
+font-size:14px;
+opacity:0.7;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+header{flex-direction:column}
+nav{margin-top:10px}
+.about-wrap{grid-template-columns:1fr}
+section{padding:120px 30px}
+.hero-text h1{font-size:38px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<!-- LOGO OPTION 2 -->
+<img src="https://dummyimage.com/420x120/00e0ff/000000&text=Digivolt+⚡" alt="Digivolt Logo">
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home">
+<div class="hero-text">
+<h1>Powering Enterprise Digital Growth</h1>
+<p>
+Digivolt delivers enterprise-grade digital marketing solutions designed to elevate brand equity, accelerate growth, and create enduring digital value.
+</p>
+<a href="#contact" class="btn">Consult With Us</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Digivolt</h2>
+<div class="about-wrap">
+<img src="https://images.unsplash.com/photo-1556761175-4b46a572b786">
+<div>
+<div class="about-logo">
+<img src="https://dummyimage.com/420x120/00e0ff/000000&text=Digivolt+⚡">
+</div>
+<p>
+<strong>Digivolt</strong> is a luxury digital marketing agency headquartered in Sterling Skyline, Indore 452016, delivering enterprise-level digital solutions for brands that demand excellence, precision, and measurable growth.
+</p>
+</div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="title">Our Services</h2>
+<div class="services">
+
+<div class="card">
+<img class="icon" src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png">
+<h3>Enterprise SEO</h3>
+<p>Authority-driven SEO strategies built for scale.</p>
+<img class="preview" src="https://images.unsplash.com/photo-1560264356-6a0c7a0f1e1b">
+</div>
+
+<div class="card">
+<img class="icon" src="https://cdn-icons-png.flaticon.com/512/3126/3126517.png">
+<h3>Performance Marketing</h3>
+<p>ROI-focused Google & Meta advertising.</p>
+<img class="preview" src="https://images.unsplash.com/photo-1581091215368-6d0d9b1f7f1c">
+</div>
+
+<div class="card">
+<img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+<h3>Social Media Strategy</h3>
+<p>Luxury brand storytelling & engagement.</p>
+<img class="preview" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2">
+</div>
+
+<div class="card">
+<img class="icon" src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png">
+<h3>Brand & Website Experience</h3>
+<p>High-conversion digital ecosystems.</p>
+<img class="preview" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact Digivolt</h2>
+<form>
+<input placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<input placeholder="Your Phone">
+<textarea rows="4" placeholder="Your Message"></textarea>
+<button>Send Enquiry</button>
+<p style="margin-top:20px;text-align:center;opacity:0.8">
+📞 +91 9893093634<br>
+📧 digivolt.service@gmail.com<br>
+📍 Sterling Skyline, Indore 452016
+</p>
+</form>
+</section>
+
+<a class="whatsapp" href="https://wa.me/919893093634" target="_blank">WhatsApp Us</a>
+
+<footer>
+© 2026 Digivolt | The Best Digital Services
+</footer>
+
+</body>
+</html>
